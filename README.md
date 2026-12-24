@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-15 · 27 次提交 · **千界花园 I2 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-claimcheck/commits/main) · **千界花园 I2 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 每条公开主张必须绑定 DOI 与可核对的元数据期望（年份/作者/期刊），由工具对照 Crossref 公开 API 逐条输出五态判定；离线模式只做结构校验并如实输出「受阻」。
 
@@ -68,8 +68,8 @@ CI 另有 structure 与 ledger validation 两步，见 `.github/workflows/ci.yml
 
 | 项目 | 关系 |
 |---|---|
-| [garden-fcf](https://github.com/yimeng2026/garden-fcf) | claimcheck 字段内嵌 |
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 引文完整性对齐 |
-| [garden-cea](https://github.com/yimeng2026/garden-cea) / [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | 语料：七论与 P1–P6 的引文-主张核对对象 |
+| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | claimcheck 字段内嵌 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 引文完整性对齐 |
+| [garden-cea](https://github.com/YIMENGLAOSHI/garden-cea) / [garden-device-briefs](https://github.com/YIMENGLAOSHI/garden-device-briefs) | 语料：七论与 P1–P6 的引文-主张核对对象 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
